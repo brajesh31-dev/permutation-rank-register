@@ -1,0 +1,7 @@
+# Six-tile permutation model
+
+Permutation is a dense own-entry array length6, integers0..5 each exactly once. Null, holes, duplicates, or out-of-range values are rejected. Tile letters A–F are fixed symbolic labels in increasing order. Ranks integer0..719 because 6!=720. Canonical rank starts with remaining [0,1,2,3,4,5], takes the position of the current tile within remaining, contributes index×factorial(5−i), then removes that tile. The resulting digits are the number of smaller symbols to the right, whose sum is inversion count. Each digit range is 0..5−i; last digit always0. Unrank performs quotient/remainder at the same weights and removes chosen symbol from remaining. Exact inverse verified over every possible input.
+
+Move chooses a specific tile and swaps it with adjacent position if within bounds; a boundary move leaves order unchanged. Independent enumeration uses six nested loops with uniqueness filter, not rank/unrank algorithm. Tests compare rank and unrank to enumeration order and calculate inversion digits by all smaller-right comparisons.
+
+SVG mapping uses fixed viewBox360×160, x=30+60i; top source x of symbol and bottom x of its destination index. Each actual cubic ribbon begins at y30 and ends at y130; crossings are visual only. Text labels and tile strips identify exact order independent of color. Draft invalid rank hides draft map and blocks Apply/reorder, preserving applied state. Distinct valid snapshots clone order and history capped32; Undo restores previous applied order and draft; Reset clears. Nothing persists.
