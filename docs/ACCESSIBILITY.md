@@ -1,0 +1,3 @@
+# Accessibility
+
+Native rank input, tile selector and earlier/later buttons support keyboard and touch. Explicit rank range and invalid status; boundary and invalid-state buttons are disabled. The ribbon diagram is supplemental; labeled tile strips and exact rank, inverse and inversion receipts identify the order independent of color. Semantic table with headers and caption shows factorial digits and contributions. Local focusable table scroll avoids document overflow. Layout reflows responsively and has no motion, flashing, remote fonts or audio. Hosted fixtures cover representative widths and reduced-motion preferences, not formal accessibility certification.
