@@ -1,0 +1,36 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Permutation Rank Register — factorial ordering</title>
+<meta name="description" content="Explore exact rank and unrank for all 720 arrangements of six symbolic tiles.">
+<link rel="canonical" href="https://brajesh31-dev.github.io/permutation-rank-register/">
+<link rel="stylesheet" href="./style.css"><link rel="icon" href="./art/register.svg"></head>
+<body><a class="skip" href="#bench">Skip to rank bench</a>
+<header><span>PERMUTATION / RANK REGISTER</span><span>ORDER STUDIES · PLATE 06</span></header>
+<main><section class="intro"><div><p class="label">SIX TILES / 720 ARRANGEMENTS</p>
+<h1>Change the order.<br>Find its number.</h1>
+<p>Explore all permutations of six distinct symbolic tiles, ordered lexicographically from A B C D E F through F E D C B A. Move tiles or enter a rank and inspect exact factorial-digit arithmetic.</p></div>
+<img src="./art/register.svg" alt="Original ribbon permutation plate" width="180" height="120"></section>
+<div class="bench" id="bench"><section class="plate"><p class="label">APPLIED / SOURCE TO ARRANGEMENT</p>
+<svg id="map" viewBox="0 0 360 160" role="img" aria-label="Applied permutation mapping"></svg>
+<div id="tiles" class="tiles" aria-label="Applied tile order"></div>
+<p id="applied-receipt" class="receipt"></p><p id="inverse-receipt"></p>
+<p class="label">APPLIED / FACTORIAL DIGITS</p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Scrollable rank table">
+<table><caption>Rank contributions in left-to-right order</caption>
+<thead><tr><th scope="col">Tile</th><th scope="col">Digit</th><th scope="col">Weight</th><th scope="col">Contribution</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p class="label">DRAFT / ARRANGEMENT</p>
+<svg id="draft-map" viewBox="0 0 360 160" role="img" aria-label="Draft permutation mapping"></svg>
+<div id="draft-tiles" class="tiles" aria-label="Draft tile order"></div>
+<p id="draft-receipt" class="receipt draft"></p></section>
+<aside><p class="label">ORDER CONTROL / DRAFT</p>
+<label for="rank">Rank (0–719)</label><input id="rank" type="number" min="0" max="719" step="1" value="0">
+<p>Enter a rank to unrank it into the draft arrangement. Or select a tile and move it one position at a time; its exact rank is updated automatically.</p>
+<label for="tile">Tile to move</label><select id="tile"></select>
+<div class="actions"><button id="earlier">Move earlier</button><button id="later">Move later</button></div>
+<div class="actions"><button id="apply">Apply</button><button id="undo">Undo</button><button id="reset">Reset</button></div>
+<p id="status" role="status"></p><p>History: <span id="history">0</span></p>
+<h2>Study arrangements</h2><div class="presets" id="presets"></div>
+<p>Ranks are zero-based. Reorder steps and rank changes affect only the draft until Apply. Invalid typed ranks block Apply and reordering until corrected.</p>
+</aside></div>
+<section class="notes"><h2>Read the rank</h2><p>Reference: <a href="https://mathweb.ucsd.edu/~gptesler/184a/slides/rank_17-handout.pdf">UC San Diego ranking and unranking lecture</a>. A factorial digit counts unused smaller symbols to the right; multiplying by successive factorial weights gives the lexicographic rank. Unranking performs the inverse selection from the remaining symbols.</p></section>
+</main><footer>Independent discrete mathematics · symbolic tiles · no stored data</footer><script type="module" src="./app.mjs"></script></body></html>
