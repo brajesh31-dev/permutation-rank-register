@@ -35,9 +35,13 @@ flowchart TD
 ```
 
 ## Run and verify
-Serve static site directory over HTTP; runtime has no dependencies. Node24 npm test enumerates all720 permutations independently with six nested loops and uniqueness filtering, compares each rank/unrank, inversion digits and all8640 adjacent move operations, and tests bounds, dense arrays, invalid input and immutable history. Hosted browser checks actual ribbon path/target attributes, tile labels, exact rank and inverse receipts, row contribution, native reorder and rank input, invalid draft, keyboard/touch, narrow viewports and custom404. These are intended gates until actual hosted evidence.
+Serve static site directory over HTTP; runtime has no dependencies. Node24 npm test enumerates all720 permutations independently with six nested loops and uniqueness filtering, compares each rank/unrank, inversion digits and all8640 adjacent move operations, and tests bounds, dense arrays, invalid input and immutable history. Hosted browser checks actual ribbon path/target attributes, tile labels, exact rank and inverse receipts, row contribution, native reorder and rank input, invalid draft, keyboard/touch, narrow viewports and custom404. The verified results are recorded below.
 
 ## Sources and limits
 UC San Diego [Ranking and Unranking lecture](https://mathweb.ucsd.edu/~gptesler/184a/slides/rank_17-handout.pdf) supplies general lexicographic ranking mathematical context. No copied lecture examples, illustrations, code or prose. All six symbolic tiles, examples, artwork and fixtures are original. NASA Space Apps Create Your Own Challenge is broad independent educational inspiration only, not official participation or affiliation. No real rankings, sorting personal records, security, prediction, random selection, external runtime, stored data or audio.
 
 See [security](SECURITY.md), [contributing](CONTRIBUTING.md), [support](SUPPORT.md) and [notice](NOTICE.md). Public source availability does not grant a distribution license.
+
+## Verified deployment — 29 December 2026
+
+The exact initial source commit `ae88b9ae05e1b0b786f9c236fe3e44f0583c65e9` passed [Pages build and browser verification](https://github.com/brajesh31-dev/permutation-rank-register/actions/runs/52524121462) and [CodeQL](https://github.com/brajesh31-dev/permutation-rank-register/actions/runs/52524121451). The independent insertion-generated oracle additionally verified all 720 permutations and 8,640 adjacent operations with 20,160 comparisons. On the live site, moving B earlier changed the draft rank to 120, changed its SVG endpoint from x=90 to x=30, and left applied rank 0 until Apply. Undo restored rank 0; rank 719 reversed the order with 15 inversions, invalid rank 720 blocked Apply, rank 360 yielded D A B C E F, and Reset restored rank 0 and empty history. See [testing evidence](docs/TESTING.md).
