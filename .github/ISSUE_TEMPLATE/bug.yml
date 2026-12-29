@@ -1,0 +1,16 @@
+name: Permutation rank or layout discrepancy
+description: Report reproducible symbolic arrangement behavior
+title: "[Bug]: "
+body:
+  - type: textarea
+    id: order
+    attributes:
+      label: Symbolic order or rank, draft or applied state and move
+    validations:
+      required: true
+  - type: textarea
+    id: values
+    attributes:
+      label: Expected and observed rank/inverse, browser and viewport
+    validations:
+      required: true
